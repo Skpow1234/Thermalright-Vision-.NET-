@@ -1,8 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "tQ9v7jZc3+k=",
+  "dgSpecHash": "MhOIxHCUWIs=",
   "success": true,
   "projectFilePath": "C:\\Users\\Juan\\Desktop\\Ingenieria inversa\\thermalright-vision-net\\ThermalrightVision.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\Juan\\AppData\\Local\\Temp\\cursor-sandbox-cache\\dc841d58d61de466fa6a2b982ec97010\\nuget\\microsoft.netcore.app.ref\\8.0.34\\microsoft.netcore.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\Juan\\AppData\\Local\\Temp\\cursor-sandbox-cache\\dc841d58d61de466fa6a2b982ec97010\\nuget\\microsoft.windowsdesktop.app.ref\\8.0.34\\microsoft.windowsdesktop.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\Juan\\AppData\\Local\\Temp\\cursor-sandbox-cache\\dc841d58d61de466fa6a2b982ec97010\\nuget\\microsoft.aspnetcore.app.ref\\8.0.34\\microsoft.aspnetcore.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\Juan\\AppData\\Local\\Temp\\cursor-sandbox-cache\\dc841d58d61de466fa6a2b982ec97010\\nuget\\microsoft.netcore.app.host.win-x64\\8.0.34\\microsoft.netcore.app.host.win-x64.8.0.34.nupkg.sha512"
+  ],
   "logs": []
 }

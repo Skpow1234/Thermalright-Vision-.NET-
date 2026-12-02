@@ -112,7 +112,7 @@ Temp CPU: abre **HWiNFO** → Settings → activa **Shared Memory Support**.
 | Parámetro | Tipo | Default | Qué hace |
 |-----------|------|---------|----------|
 | `startHidden` | bool | `false` | Reserva; la app ya corre en bandeja. |
-| `runAtLogin` | bool | `false` | Si `true` al cargar config, registra inicio con Windows. También se cambia desde la bandeja. |
+| `runAtLogin` | bool | `false` | Inicio con Windows (aparece en Administrador de tareas → Aplicaciones de arranque). También desde la bandeja. |
 | `watchConfig` | bool | `true` | Recarga automática al guardar `config.json`. |
 | `width` | número | *(omitir)* | Fuerza ancho del framebuffer. Sin esto usa el del handshake (esta unidad: 1600). |
 | `height` | número | *(omitir)* | Fuerza alto (esta unidad: 720). Solo si sabes lo que haces. |

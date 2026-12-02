@@ -1,14 +1,14 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
-    "net8.0-windows7.0": {}
+    "net8.0-windows": {}
   },
   "libraries": {},
   "projectFileDependencyGroups": {
-    "net8.0-windows7.0": []
+    "net8.0-windows": []
   },
   "packageFolders": {
-    "C:\\Users\\Juan\\AppData\\Local\\Temp\\cursor-sandbox-cache\\bc75b675635eafa13eed13a5d3568801\\nuget": {}
+    "C:\\Users\\Juan\\AppData\\Local\\Temp\\cursor-sandbox-cache\\dc841d58d61de466fa6a2b982ec97010\\nuget": {}
   },
   "project": {
     "version": "1.0.0",
@@ -16,7 +16,7 @@
       "projectUniqueName": "C:\\Users\\Juan\\Desktop\\Ingenieria inversa\\thermalright-vision-net\\ThermalrightVision.csproj",
       "projectName": "ThermalrightVision",
       "projectPath": "C:\\Users\\Juan\\Desktop\\Ingenieria inversa\\thermalright-vision-net\\ThermalrightVision.csproj",
-      "packagesPath": "C:\\Users\\Juan\\AppData\\Local\\Temp\\cursor-sandbox-cache\\bc75b675635eafa13eed13a5d3568801\\nuget",
+      "packagesPath": "C:\\Users\\Juan\\AppData\\Local\\Temp\\cursor-sandbox-cache\\dc841d58d61de466fa6a2b982ec97010\\nuget",
       "outputPath": "C:\\Users\\Juan\\Desktop\\Ingenieria inversa\\thermalright-vision-net\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
@@ -30,7 +30,8 @@
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
-        "net8.0-windows7.0": {
+        "net8.0-windows": {
+          "framework": "net8.0-windows7.0",
           "targetAlias": "net8.0-windows",
           "projectReferences": {}
         }
@@ -44,10 +45,12 @@
         "enableAudit": "true",
         "auditLevel": "low",
         "auditMode": "direct"
-      }
+      },
+      "SdkAnalysisLevel": "10.0.400"
     },
     "frameworks": {
-      "net8.0-windows7.0": {
+      "net8.0-windows": {
+        "framework": "net8.0-windows7.0",
         "targetAlias": "net8.0-windows",
         "imports": [
           "net461",
@@ -60,6 +63,24 @@
         ],
         "assetTargetFallback": true,
         "warn": true,
+        "downloadDependencies": [
+          {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[8.0.34, 8.0.34]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Host.win-x64",
+            "version": "[8.0.34, 8.0.34]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[8.0.34, 8.0.34]"
+          },
+          {
+            "name": "Microsoft.WindowsDesktop.App.Ref",
+            "version": "[8.0.34, 8.0.34]"
+          }
+        ],
         "frameworkReferences": {
           "Microsoft.NETCore.App": {
             "privateAssets": "all"
@@ -68,7 +89,7 @@
             "privateAssets": "none"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.427/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

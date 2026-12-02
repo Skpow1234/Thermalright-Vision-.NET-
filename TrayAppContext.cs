@@ -24,7 +24,7 @@ public sealed class TrayAppContext : ApplicationContext
     public TrayAppContext()
     {
         _config = AppConfig.Load(_baseDir);
-        StartupHelper.Apply(_config.RunAtLogin, Path.Combine(_baseDir, "ThermalrightVision.exe"));
+        StartupHelper.EnsureRegistered(_config.RunAtLogin, Path.Combine(_baseDir, "ThermalrightVision.exe"));
         _watcher = new ConfigWatcher(_baseDir, RequestReload, _config.WatchConfig);
 
         _tray = new NotifyIcon
@@ -56,7 +56,8 @@ public sealed class TrayAppContext : ApplicationContext
     private void ToggleLogin()
     {
         bool next = !StartupHelper.IsEnabled();
-        StartupHelper.Apply(next, Path.Combine(_baseDir, "ThermalrightVision.exe"));
+        StartupHelper.SetEnabled(next, Path.Combine(_baseDir, "ThermalrightVision.exe"));
+        StartupHelper.PersistRunAtLogin(_baseDir, next);
         _tray.ContextMenuStrip = BuildMenu();
         _tray.ShowBalloonTip(2000, "Thermalright Vision", next ? "Se iniciará con Windows." : "Ya no inicia con Windows.", ToolTipIcon.Info);
     }
@@ -158,7 +159,7 @@ public sealed class TrayAppContext : ApplicationContext
                 {
                     _reloadRequested = false;
                     _config = AppConfig.Load(_baseDir);
-                    StartupHelper.Apply(_config.RunAtLogin, Path.Combine(_baseDir, "ThermalrightVision.exe"));
+                    StartupHelper.EnsureRegistered(_config.RunAtLogin, Path.Combine(_baseDir, "ThermalrightVision.exe"));
                     _watcher?.Dispose();
                     _watcher = new ConfigWatcher(_baseDir, RequestReload, _config.WatchConfig);
                     _tray.ContextMenuStrip = BuildMenu();

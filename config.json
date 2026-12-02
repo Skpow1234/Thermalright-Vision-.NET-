@@ -18,6 +18,6 @@
   "showGpu": true,
   "showRam": true,
   "startHidden": false,
-  "runAtLogin": false,
+  "runAtLogin": true,
   "watchConfig": true
 }
